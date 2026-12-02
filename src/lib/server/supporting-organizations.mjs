@@ -4,13 +4,14 @@ import { renderEditorialBody } from './editorial.mjs';
 import { safeSoftwareLink } from '../software/catalog.mjs';
 import { reviewHref } from '../legacy-routes.js';
 
-export function prepareSupportingOrganizations(content, logos) {
+export function prepareSupportingOrganizations(content, logos, membership) {
   const path = '/community/supporting-organizations/';
   const html = (value) => renderEditorialBody(value ?? '', path);
   const company = (record) => {
     const logo = safeSoftwareLink(currentCompanyLogo(record, logos));
     const href = safeSoftwareLink(record.href);
-    if (!logo || !href) throw new Error('Company links and logos must use safe HTTP(S) URLs.');
+    if ((!logo && record.logo) || !href)
+      throw new Error('Company links and logos must use safe HTTP(S) URLs.');
     return { ...record, logo, href: reviewHref(href) };
   };
   if (!content.title?.trim()) throw new Error('Supporting organizations title is required.');
@@ -29,7 +30,9 @@ export function prepareSupportingOrganizations(content, logos) {
     sections: (content.sections ?? []).map((section) => {
       if (!['platinum', 'gold', 'silver', 'infraDonors', 'supporting'].includes(section.key))
         throw new Error('Unknown organization section.');
-      const companies = section.key === 'infraDonors' ? donors : (records.tiers[section.key] ?? []);
+      const companies =
+        membership?.[section.key] ??
+        (section.key === 'infraDonors' ? donors : (records.tiers[section.key] ?? []));
       return {
         ...section,
         descriptionHtml: html(section.description),

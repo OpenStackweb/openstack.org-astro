@@ -1,9 +1,9 @@
 ---
 import { tinaField } from '@tinacms/astro';
 import { prepareSupportingOrganizations } from '../lib/server/supporting-organizations.mjs';
-import { loadCompanyLogos } from '../lib/server/company-logos.mjs';
+import { loadCompanyMembership } from '../lib/server/company-membership.mjs';
 const { content: raw } = Astro.props;
-const content = prepareSupportingOrganizations(raw, await loadCompanyLogos());
+const content = prepareSupportingOrganizations(raw, undefined, await loadCompanyMembership());
 
 let failedLogos = new Set();
 ---
@@ -29,7 +29,7 @@ let failedLogos = new Set();
             <>
               <a href={company.href} class="organization-link">
                 <div class="organization-logo">
-                  {failedLogos.has(company.logo) ? (
+                  {!company.logo || failedLogos.has(company.logo) ? (
                     <>
                       <span>{company.name}</span>
                     </>

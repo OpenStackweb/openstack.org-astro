@@ -25,8 +25,8 @@
     },
     {
       "key": "supporting",
-      "title": "Supporting Organizations",
-      "description": "The Supporting Organizations category has been deprecated. Take a look at the benefits of membership with OpenInfra Foundation <a href=\"https://openinfra.dev/join/members\" target=\"_new\">here</a>.If you're interested in joining, please send an email to <a href=\"mailto:ecosystem@openinfra.dev\" target=\"_new\">ecosystem@openinfra.dev</a>"
+      "title": "Associate Members",
+      "description": "Associate Members support the OpenInfra Foundation and the open source infrastructure community. Learn more about [Foundation membership](https://openinfra.org/join/members)."
     }
   ],
   "infrastructureDonors": [

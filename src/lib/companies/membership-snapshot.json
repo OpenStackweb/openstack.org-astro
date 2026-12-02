@@ -1,0 +1,485 @@
+{
+  "platinum": [
+    {
+      "id": 1184,
+      "name": "Ant Group",
+      "href": "https://www.antgroup.com/en",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/antgroup-sm.png"
+    },
+    {
+      "id": 216,
+      "name": "Ericsson",
+      "href": "/community/supporting-organizations/profile/ericsson/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/ericsson-sm.png"
+    },
+    {
+      "id": 248,
+      "name": "Huawei",
+      "href": "/community/supporting-organizations/profile/huawei/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/huawei-new-sm.jpg"
+    },
+    {
+      "id": 1152,
+      "name": "OKESTRO",
+      "href": "http://okestro.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/okestro-sm2.png"
+    },
+    {
+      "id": 1,
+      "name": "Rackspace",
+      "href": "/community/supporting-organizations/profile/rackspace/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1/logos/rackspace-sm1.png"
+    },
+    {
+      "id": 1146,
+      "name": "Viettel",
+      "href": "https://viettel.com.vn/vi/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1146/logos/viettel-new-sm.png"
+    },
+    {
+      "id": 475,
+      "name": "Wind River",
+      "href": "/community/supporting-organizations/profile/wind-river/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/windriver-sm.png"
+    }
+  ],
+  "gold": [
+    {
+      "id": 667,
+      "name": "Bloomberg",
+      "href": "https://www.bloomberg.com/company/values/tech-at-bloomberg/open-source/?utm_medium=cto&utm_content=site-partner&utm_source=site-partner&utm_campaign=MKTG_2022TechEvent_OpenInfra&tactic=622682",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/667/logos/bloomberg-lg.png"
+    },
+    {
+      "id": 57,
+      "name": "Canonical",
+      "href": "/community/supporting-organizations/profile/canonical/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/57/logos/Canonical-lg.png"
+    },
+    {
+      "id": 1006,
+      "name": "China Mobile",
+      "href": "http://www.chinamobileltd.com/en/global/home.php",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/chinamobile-sm.jpg"
+    },
+    {
+      "id": 1062,
+      "name": "China Unicom",
+      "href": "http://www.chinaunicom.com.cn/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/China-Unicom.png"
+    },
+    {
+      "id": 695,
+      "name": "Cleura",
+      "href": "/community/supporting-organizations/profile/city-network/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/695/logos/cleura-lg.jpg"
+    },
+    {
+      "id": 195,
+      "name": "Deutsche Telekom",
+      "href": "/community/supporting-organizations/profile/deutsche-telekom/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/195/logos/tsystems-sm.png"
+    },
+    {
+      "id": 227,
+      "name": "Red Hat, Inc.",
+      "href": "/community/supporting-organizations/profile/red-hat/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/RedHat-sm.png"
+    },
+    {
+      "id": 430,
+      "name": "ZTE Corporation",
+      "href": "/community/supporting-organizations/profile/zte-corporation/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/zte-logo-en-big.png"
+    }
+  ],
+  "silver": [
+    {
+      "id": 1215,
+      "name": "Acme Gating",
+      "href": "https://acmegating.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/acmegating-sm.png"
+    },
+    {
+      "id": 24,
+      "name": "AMD",
+      "href": "http://www.amd.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/24/logos/amd-sm.png"
+    },
+    {
+      "id": 1287,
+      "name": "AXLBIT",
+      "href": "https://axlbit.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1287/logos/axlbit-sm.png"
+    },
+    {
+      "id": 5099,
+      "name": "Bai Xin Information Technology Co., Ltd.",
+      "href": "https://www.100trust.cn/product/39.html",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/baixin-sm2.png"
+    },
+    {
+      "id": 56,
+      "name": "B1 Systems",
+      "href": "http://www.b1-systems.de/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/logos/b1systems.jpg"
+    },
+    {
+      "id": 1185,
+      "name": "Cloud & Heat",
+      "href": "/community/supporting-organizations/profile/cloud-and-heat/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/cloudandheat-sm.png"
+    },
+    {
+      "id": 1192,
+      "name": "Cloudbase Solutions",
+      "href": "/community/supporting-organizations/profile/cloudbase-solutions/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1192/logos/Sponsor-Logos-Silver-CloudbaseSolutions.png"
+    },
+    {
+      "id": 1238,
+      "name": "CloudFerro",
+      "href": "https://cloudferro.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1238/logos/cloudferro-lg.png"
+    },
+    {
+      "id": 1308,
+      "name": "Cloudification",
+      "href": "/community/supporting-organizations/profile/cloudification/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1308/logos/cloudification-sm1.png"
+    },
+    {
+      "id": 1193,
+      "name": "Coredge",
+      "href": "/community/supporting-organizations/profile/coredge/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1193/logos/coredge-sm1.png"
+    },
+    {
+      "id": 5097,
+      "name": "Digital China Cloud Technology Information Technology Co., Ltd.",
+      "href": "https://en.digitalchina.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5097/logos/digitalchina-sm1.png"
+    },
+    {
+      "id": 506,
+      "name": "EasyStack",
+      "href": "/community/supporting-organizations/profile/easystack/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/506/logos/easystack-sm1.png"
+    },
+    {
+      "id": 645,
+      "name": "Elastx AB",
+      "href": "/community/supporting-organizations/profile/elastx-ab/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/Elastx-Logo-sm2.jpg"
+    },
+    {
+      "id": 582,
+      "name": "Fairbanks",
+      "href": "/community/supporting-organizations/profile/Fairbanks/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/582/logos/fairbanks-lg.png"
+    },
+    {
+      "id": 1286,
+      "name": "FPT Smart Cloud",
+      "href": "https://fptsmartcloud.com/en/home/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/fptsmartcloud-sm.png"
+    },
+    {
+      "id": 403,
+      "name": "Fujitsu",
+      "href": "/community/supporting-organizations/profile/fujitsu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/fujitsu-logosm.png"
+    },
+    {
+      "id": 1164,
+      "name": "G-Research",
+      "href": "https://www.gresearch.co.uk/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1164/logos/gresearch-sm1.png"
+    },
+    {
+      "id": 1330,
+      "name": "GEICO",
+      "href": "https://www.geico.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/geico-sm.png"
+    },
+    {
+      "id": 525,
+      "name": "New H3C Technologies Co., Limited",
+      "href": "/community/supporting-organizations/profile/new-h3c-technologies-co.-limited/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/525/logos/h3c-sm.jpg"
+    },
+    {
+      "id": 344,
+      "name": "Hitachi Vantra",
+      "href": "/community/supporting-organizations/profile/hitachi-vantra/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/Hitachi-150x304-version.png"
+    },
+    {
+      "id": 605,
+      "name": "IEI SYSTEM",
+      "href": "/community/supporting-organizations/profile/iei-system/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/605/logos/ieitsystems-sm1.png"
+    },
+    {
+      "id": 1187,
+      "name": "Infomaniak",
+      "href": "/community/supporting-organizations/profile/Infomaniak/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/infomaniak-sm.png"
+    },
+    {
+      "id": 1342,
+      "name": "MenzelIT",
+      "href": "https://menzel-it.net/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/menzelit-sm.png"
+    },
+    {
+      "id": 1228,
+      "name": "NETWAYS Managed Services GmbH",
+      "href": "/community/supporting-organizations/profile/netways-gmbh/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/netways-sm.png"
+    },
+    {
+      "id": 1212,
+      "name": "NHN",
+      "href": "https://www.nhncloud.com/kr",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/nhn-sm.png"
+    },
+    {
+      "id": 776,
+      "name": "NTT Communications",
+      "href": "https://www.ntt.com/en/index.html",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/776/logos/docomo-business-sm.png"
+    },
+    {
+      "id": 1118,
+      "name": "NTT TechnoCross",
+      "href": "https://www.ntt-tx.co.jp/eng/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/ntt-tx-sm2.png"
+    },
+    {
+      "id": 1166,
+      "name": "OpenMetal",
+      "href": "/community/supporting-organizations/profile/open-metal/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/openmetal-sm.jpg"
+    },
+    {
+      "id": 1208,
+      "name": "OSISM",
+      "href": "/community/supporting-organizations/profile/osism/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/OSISM-SM.png"
+    },
+    {
+      "id": 698,
+      "name": "OVHcloud",
+      "href": "/community/supporting-organizations/profile/ovh-group/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/OVH-new-sm.jpg"
+    },
+    {
+      "id": 1277,
+      "name": "PlanetHoster",
+      "href": "/community/supporting-organizations/profile/planethoster/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1277/logos/planethoster-sm.png"
+    },
+    {
+      "id": 718,
+      "name": "Platform9 Systems, Inc",
+      "href": "/community/supporting-organizations/profile/platform-9/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/platform9-sm.png"
+    },
+    {
+      "id": 1300,
+      "name": "PowerLeader",
+      "href": "/community/supporting-organizations/profile/powerleader/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1300/logos/powerleader-sm.jpg"
+    },
+    {
+      "id": 603,
+      "name": "Everpure",
+      "href": "/community/supporting-organizations/profile/Everpure/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/603/logos/evepure-sm.png"
+    },
+    {
+      "id": 1299,
+      "name": "Rapifuzz",
+      "href": "/community/supporting-organizations/profile/rapifuzz/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/rapifuzz-sm.jpg"
+    },
+    {
+      "id": 1262,
+      "name": "Schwarz IT",
+      "href": "/community/supporting-organizations/profile/schwarz-it/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1262/logos/stackit-sm-copy.png"
+    },
+    {
+      "id": 5092,
+      "name": "Sichuan Huakun Zhenyu Intelligent Technology Co., Ltd",
+      "href": "https://www.schkzy.com/cn/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/haukun-sm.jpg"
+    },
+    {
+      "id": 1174,
+      "name": "Societe Generale",
+      "href": "https://www.societegenerale.com/en/home",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/societe-generale-sm.png"
+    },
+    {
+      "id": 1135,
+      "name": "StackHPC",
+      "href": "/community/supporting-organizations/profile/stackhpc/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1135/logos/StackHPC-sm1.png"
+    },
+    {
+      "id": 1275,
+      "name": "Storware",
+      "href": "/community/supporting-organizations/profile/storware/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/storware-sm.png"
+    },
+    {
+      "id": 5082,
+      "name": "SQUILD",
+      "href": "/community/supporting-organizations/profile/squild/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5082/logos/squild-sm2.png"
+    },
+    {
+      "id": 1213,
+      "name": "TransIP",
+      "href": "https://www.transip.nl/",
+      "logo": ""
+    },
+    {
+      "id": 1338,
+      "name": "iSoftStone",
+      "href": "https://www.thtf.com.cn/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1338/logos/isoft-sm.png"
+    },
+    {
+      "id": 623,
+      "name": "Ultimum Technologies a.s.",
+      "href": "/community/supporting-organizations/profile/ultimum-technologies-sro/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/ULTIMUM-TECHNOLOGIES-320x132-updated.png"
+    },
+    {
+      "id": 120,
+      "name": "VEXXHOST, Inc.",
+      "href": "/community/supporting-organizations/profile/vexxhost/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/120/logos/vexxhost-sm-copy.jpg"
+    },
+    {
+      "id": 1328,
+      "name": "VyOS",
+      "href": "https://vyos.io/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1328/logos/vyos-sm1.png"
+    },
+    {
+      "id": 1326,
+      "name": "Henan Kunlun Technologies Co., Ltd.",
+      "href": "https://www.kunlunit.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/kunlun-sm.png"
+    },
+    {
+      "id": 1321,
+      "name": "Worteks",
+      "href": "https://www.worteks.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/worteks-sm.png"
+    },
+    {
+      "id": 5102,
+      "name": "Cloudera",
+      "href": "https://www.cloudera.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5102/logos/cloudera-sm.png"
+    },
+    {
+      "id": 105,
+      "name": "Mirantis",
+      "href": "/community/supporting-organizations/profile/mirantis/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/mirantis-sm.png"
+    },
+    {
+      "id": 5095,
+      "name": "vmind",
+      "href": "https://www.vmind.com.tr/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5095/logos/vMind-sm2.png"
+    },
+    {
+      "id": 1306,
+      "name": "Workday",
+      "href": "https://www.workday.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/workday-sm.png"
+    },
+    {
+      "id": 1087,
+      "name": "hystax",
+      "href": "/community/supporting-organizations/profile/hystax/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/hystax-sm2.png"
+    },
+    {
+      "id": 5104,
+      "name": "Leaseweb",
+      "href": "https://www.leaseweb.com/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5104/logos/leaseweb-sm.png"
+    },
+    {
+      "id": 1274,
+      "name": "Wuhan Yangtze Computing Technologies Company",
+      "href": "/community/supporting-organizations/profile/wuhan-yangtze-computing-technologies-company/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1274/logos/WuhanYangtze-sm.jpg"
+    },
+    {
+      "id": 1335,
+      "name": "ZConverter",
+      "href": "/community/supporting-organizations/profile/zconverter/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1335/logos/zconverter-sm-new.png"
+    },
+    {
+      "id": 1017,
+      "name": "China Telecom",
+      "href": "/community/supporting-organizations/profile/china-telecom/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/CT-sm.png"
+    },
+    {
+      "id": 5100,
+      "name": "CECloud",
+      "href": "/community/supporting-organizations/profile/cecloud/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5100/logos/CECloud-sm.png"
+    },
+    {
+      "id": 5101,
+      "name": "KT Cloud",
+      "href": "https://cloud.kt.com/en/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5101/logos/ktcloud-sm.png"
+    },
+    {
+      "id": 9,
+      "name": "Dell",
+      "href": "/community/supporting-organizations/profile/dell/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/9/logos/dell-tech-sm1.png"
+    }
+  ],
+  "infraDonors": [
+    {
+      "id": 1,
+      "name": "Rackspace",
+      "href": "/community/supporting-organizations/profile/rackspace/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1/logos/rackspace-sm1.png"
+    },
+    {
+      "id": 120,
+      "name": "VEXXHOST, Inc.",
+      "href": "/community/supporting-organizations/profile/vexxhost/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/120/logos/vexxhost-sm-copy.jpg"
+    },
+    {
+      "id": 698,
+      "name": "OVHcloud",
+      "href": "/community/supporting-organizations/profile/ovh-group/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/OVH-new-sm.jpg"
+    },
+    {
+      "id": 1166,
+      "name": "OpenMetal",
+      "href": "/community/supporting-organizations/profile/open-metal/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/openmetal-sm.jpg"
+    }
+  ],
+  "supporting": []
+}
