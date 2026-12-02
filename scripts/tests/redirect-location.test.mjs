@@ -44,8 +44,16 @@ test('annual Survey entry escapes a cached legacy root redirect without forwardi
 
 test('old annual landing link drops obsolete BackURL and opens the current workspace', async () => {
   const { readFile } = await import('node:fs/promises');
-  const rules = JSON.parse(await readFile(new URL('../../src/lib/content/redirects.json', import.meta.url)));
-  const rule = rules.find(row => row.from === '/user-survey/survey-2026/landing/');
+  const rules = JSON.parse(
+    await readFile(new URL('../../src/lib/content/redirects.json', import.meta.url)),
+  );
+  const rule = rules.find((row) => row.from === '/user-survey/survey-2026/landing/');
   assert.equal(rule.status, 302);
-  assert.equal(redirectLocation(rule, 'https://www.openstack.org/user-survey/survey-2026/landing?BackURL=%2Fuser-survey%2Fsurvey-2026'), '/user-survey/?entry=annual');
+  assert.equal(
+    redirectLocation(
+      rule,
+      'https://www.openstack.org/user-survey/survey-2026/landing?BackURL=%2Fuser-survey%2Fsurvey-2026',
+    ),
+    '/user-survey/?entry=annual',
+  );
 });
