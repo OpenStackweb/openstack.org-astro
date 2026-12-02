@@ -664,6 +664,11 @@
     "status": 301
   },
   {
+    "from": "/user-survey/survey-2026/landing/",
+    "to": "/user-survey/?entry=annual",
+    "status": 302
+  },
+  {
     "from": "/survey-report/",
     "to": "/analytics/",
     "status": 301
