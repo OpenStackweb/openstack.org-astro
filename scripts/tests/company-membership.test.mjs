@@ -30,7 +30,7 @@ test('new companies and tier moves appear without changing imported membership',
   assert.equal(moved.silver.length, 0);
   assert.equal(moved.gold[0].name, 'vMind');
 });
-test('visibility, duplicate IDs and unsafe links are handled safely', () => {
+test('legacy visibility flags do not hide members; duplicates and unsafe links stay guarded', () => {
   const data = payload([
     company,
     company,
@@ -38,9 +38,10 @@ test('visibility, duplicate IDs and unsafe links are handled safely', () => {
     { ...company, id: 3, url: 'javascript:bad', logo: 'javascript:bad' },
   ]);
   const rows = companyMembership(data).silver;
-  assert.equal(rows.length, 2);
-  assert.equal(rows[1].href, 'https://openinfra.org/members/');
-  assert.equal(rows[1].logo, '');
+  assert.equal(rows.length, 3);
+  assert.equal(rows[1].id, 2);
+  assert.equal(rows[2].href, 'https://openinfra.org/members/');
+  assert.equal(rows[2].logo, '');
 });
 test('partial responses cannot replace a complete catalogue', () => {
   const data = payload();

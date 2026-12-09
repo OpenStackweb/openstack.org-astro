@@ -14,7 +14,7 @@ const tierKeys = new Map([
 ]);
 const profileSlugs = new Set(profiles.map((profile) => profile.slug));
 
-/** Summit owns membership and display visibility; Tina owns the surrounding copy. */
+/** Summit owns membership; Tina owns the surrounding copy. */
 export function companyMembership(payload) {
   if (payload?.id !== 1 || !Array.isArray(payload.sponsorship_types))
     throw new Error('Invalid membership catalogue');
@@ -34,7 +34,9 @@ export function companyMembership(payload) {
         !company.name.trim()
       )
         throw new Error('Incomplete membership company');
-      if (company.display_on_site === false || seen.has(company.id)) return [];
+      // Membership in the sponsored project controls inclusion. The legacy
+      // SilverStripe display_on_site flag is not managed in Summit Admin.
+      if (seen.has(company.id)) return [];
       seen.add(company.id);
       // Preserve existing local profiles; new companies link to their public website
       // rather than an uncreated local profile. The Foundation page is a safe fallback.

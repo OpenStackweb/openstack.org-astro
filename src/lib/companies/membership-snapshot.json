@@ -419,6 +419,12 @@
       "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5104/logos/leaseweb-sm.png"
     },
     {
+      "id": 5107,
+      "name": "LY Corporation",
+      "href": "https://www.lycorp.co.jp/en/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5107/logos/LY-sm.png"
+    },
+    {
       "id": 1274,
       "name": "Wuhan Yangtze Computing Technologies Company",
       "href": "/community/supporting-organizations/profile/wuhan-yangtze-computing-technologies-company/",
@@ -479,7 +485,200 @@
       "name": "OpenMetal",
       "href": "/community/supporting-organizations/profile/open-metal/",
       "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/openmetal-sm.jpg"
+    },
+    {
+      "id": 1198,
+      "name": "Oregon State University",
+      "href": "https://oregonstate.edu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1198/logos/oregonstate.png"
     }
   ],
-  "supporting": []
+  "supporting": [
+    {
+      "id": 1319,
+      "name": "ALASCA",
+      "href": "https://alasca.cloud/en/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1319/logos/alasca-sm.png"
+    },
+    {
+      "id": 1278,
+      "name": "AlmaLinux",
+      "href": "https://almalinux.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1278/logos/almalinux1.png"
+    },
+    {
+      "id": 1312,
+      "name": "Apereo Foundation",
+      "href": "https://www.apereo.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1312/logos/apereo-logo-2900-pxls-w.jpeg"
+    },
+    {
+      "id": 1218,
+      "name": "Australian Research Data Commons",
+      "href": "https://ardc.edu.au/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1218/logos/ardc.png"
+    },
+    {
+      "id": 1197,
+      "name": "CERN",
+      "href": "https://home.cern/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1197/logos/cern1.png"
+    },
+    {
+      "id": 1253,
+      "name": "CSC",
+      "href": "https://research.csc.fi/cloud-computing",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1253/logos/CSC-2012-LOGO1.png"
+    },
+    {
+      "id": 1249,
+      "name": "DMTF",
+      "href": "https://www.dmtf.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1249/logos/DMTF-logo-color-jpeg.jpg"
+    },
+    {
+      "id": 1329,
+      "name": "Eclipse Foundation",
+      "href": "https://www.eclipse.org/org/foundation/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1329/logos/eclipse-sm.png"
+    },
+    {
+      "id": 1246,
+      "name": "ECMWF",
+      "href": "https://www.ecmwf.int/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1246/logos/ecmwf.png"
+    },
+    {
+      "id": 1301,
+      "name": "Ersilia",
+      "href": "https://www.ersilia.io/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1301/logos/Ersilia-Brand.png"
+    },
+    {
+      "id": 1220,
+      "name": "IMT Atlantique",
+      "href": "https://www.imt-atlantique.fr/en",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1220/logos/imt.png"
+    },
+    {
+      "id": 1236,
+      "name": "Indiana University",
+      "href": "https://www.indiana.edu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1236/logos/IndianaUni.jpg"
+    },
+    {
+      "id": 1221,
+      "name": "inria",
+      "href": "https://www.inria.fr/en",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1221/logos/inria.png"
+    },
+    {
+      "id": 5098,
+      "name": "Kings College London",
+      "href": "https://www.kcl.ac.uk/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5098/logos/kingscollege-sm.png"
+    },
+    {
+      "id": 5083,
+      "name": "DMS Lab at Konkuk University",
+      "href": "https://dmslab-konkuk.github.io/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5083/logos/dmslab-sm.png"
+    },
+    {
+      "id": 3581,
+      "name": "New York University",
+      "href": "https://www.nyu.edu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/3581/logos/nyu-sm.jpg"
+    },
+    {
+      "id": 1257,
+      "name": "NICIS",
+      "href": "https://www.nicis.ac.za/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1257/logos/NICIS-logo-RGB.png"
+    },
+    {
+      "id": 1252,
+      "name": "NDSU",
+      "href": "https://www.ndsu.edu/cs/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1252/logos/CompSci-2.clr1.png"
+    },
+    {
+      "id": 1325,
+      "name": "Open Compute Project",
+      "href": "https://www.opencompute.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/Uploads/OCP-sm.png"
+    },
+    {
+      "id": 1223,
+      "name": "Open Source Initiative",
+      "href": "https://opensource.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1223/logos/osi-sm.png"
+    },
+    {
+      "id": 1314,
+      "name": "openEuler",
+      "href": "https://www.openeuler.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1314/logos/vertical-left.jpg"
+    },
+    {
+      "id": 1198,
+      "name": "Oregon State University",
+      "href": "https://oregonstate.edu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1198/logos/oregonstate.png"
+    },
+    {
+      "id": 1199,
+      "name": "Open Source Business Alliance",
+      "href": "https://osb-alliance.de/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1199/logos/osb.png"
+    },
+    {
+      "id": 1263,
+      "name": "Python Software Foundation",
+      "href": "https://www.python.org/psf-landing/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1263/logos/PSF-Logo-Big.png"
+    },
+    {
+      "id": 5103,
+      "name": "Southern Illinois University",
+      "href": "https://siu.edu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5103/logos/SIU-sm.jpg"
+    },
+    {
+      "id": 1341,
+      "name": "SPI",
+      "href": "https://www.spi-inc.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1341/logos/spi-sm.png"
+    },
+    {
+      "id": 1224,
+      "name": "Telecom Paris",
+      "href": "https://www.telecom-paris.fr/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1224/logos/telecomparis.png"
+    },
+    {
+      "id": 1340,
+      "name": "Trifecta Tech Foundation",
+      "href": "https://trifectatech.org/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1340/logos/trifecta-sm.png"
+    },
+    {
+      "id": 4722,
+      "name": "UC Santa Cruz",
+      "href": "https://www.ucsc.edu/",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/4722/logos/ucsantacruz-sm.png"
+    },
+    {
+      "id": 1311,
+      "name": "Valencia College",
+      "href": "https://valenciacollege.edu/future-students/bachelors.php?utm_source=partner&utm_medium=partner-link&utm_content=OpenInfra-Foundation&utm_campaign=Partner",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/1311/logos/valenciacollege-sm.png"
+    },
+    {
+      "id": 5106,
+      "name": "Kyungpook National University",
+      "href": "https://en.knu.ac.kr/main/main.htm",
+      "logo": "https://object-storage.public.mtl1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-assets-prod/companies/5106/logos/knu-sm.png"
+    }
+  ]
 }
