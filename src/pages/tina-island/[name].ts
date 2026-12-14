@@ -120,7 +120,8 @@ export const POST = experimental_createIslandRoute({
     fetch: () => loadMarketplaceHome(),
     component: MarketplaceHome,
     wrapper: { tag: 'div' },
-    propsFromData: (result) => ({
+    propsFromData: (result, params) => ({
+      section: params.get('section') === 'intro' ? 'intro' : undefined,
       content: (result as Awaited<ReturnType<typeof loadMarketplaceHome>>).data.marketplaceHome,
     }),
   },

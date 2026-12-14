@@ -122,14 +122,23 @@ const remoteIndex = categoryPages.findIndex((c) => c.slug === 'remotely-managed-
       class:list={[
         'marketplace-shell',
         { 'marketplace-training-shell': trainingListing, 'marketplace-provider-shell': !!record },
+        { 'marketplace-landing': !!home },
         { 'marketplace-shell-wide': !segments.length || category?.slug === 'drivers' },
       ]}
     >
       <div class="marketplace-sidebar">
         <nav class="marketplace-nav" aria-label="Marketplace categories">
-          <a class="marketplace-home-link" href="/marketplace/">
-            The OpenStack Marketplace
-          </a>
+          {home ? (
+            <div class="marketplace-intro">
+              <TinaIsland name="marketplace-home" params={{ section: 'intro' }} wrapper={{ tag: 'div' }}>
+                <MarketplaceHome content={home} section="intro" />
+              </TinaIsland>
+            </div>
+          ) : (
+            <a class="marketplace-home-link" href="/marketplace/">
+              The OpenStack Marketplace
+            </a>
+          )}
           {categoryPages.map((c) => (
             <a
               href={`/marketplace/${c.slug}/`}
