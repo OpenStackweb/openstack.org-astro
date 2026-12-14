@@ -130,7 +130,11 @@ const remoteIndex = categoryPages.findIndex((c) => c.slug === 'remotely-managed-
         <nav class="marketplace-nav" aria-label="Marketplace categories">
           {home ? (
             <div class="marketplace-intro">
-              <TinaIsland name="marketplace-home" params={{ section: 'intro' }} wrapper={{ tag: 'div' }}>
+              <TinaIsland
+                name="marketplace-home"
+                params={{ section: 'intro' }}
+                wrapper={{ tag: 'div' }}
+              >
                 <MarketplaceHome content={home} section="intro" />
               </TinaIsland>
             </div>
