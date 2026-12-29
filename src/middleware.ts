@@ -1,5 +1,6 @@
 import { pageRobots } from './lib/indexing.mjs';
 import { paperDownloadAssetFor } from './lib/server/paper-downloads.mjs';
+import { legacyVideoDestination } from './lib/server/legacy-video-redirect.mjs';
 import { defineMiddleware } from 'astro:middleware';
 import { env } from 'cloudflare:workers';
 import { serveMedia } from './lib/server/media-assets.mjs';
@@ -15,6 +16,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
       )
     : null;
   const redirect = redirects.find((row) => row.from === (path.endsWith('/') ? path : path + '/'));
+  const videoDestination = legacyVideoDestination(path);
   let response;
   if (pdf)
     response = new Response(null, {
@@ -29,6 +31,8 @@ export const onRequest = defineMiddleware(async (context, next) => {
         ...(redirect.status === 302 ? { 'Cache-Control': 'private, no-store' } : {}),
       },
     });
+  } else if (videoDestination) {
+    response = new Response(null, { status: 301, headers: { Location: videoDestination } });
   } else response = (await serveMedia(context.request, env.MEDIA, registry, env)) || (await next());
   if (response.headers.get('Content-Type')?.toLowerCase().includes('text/html'))
     response.headers.set('X-Robots-Tag', pageRobots(context.url, env, response.status));
