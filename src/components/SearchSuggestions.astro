@@ -84,13 +84,19 @@ const { id, value = '', compact = false } = Astro.props;
         }
       };
       const focusout = (event: FocusEvent) => {
-        if (!this.contains(event.relatedTarget as Node)) close();
+        // Safari may blur the input without focusing the tapped link before click.
+        if (event.relatedTarget && !this.contains(event.relatedTarget as Node)) close();
       };
+      const outside = (event: PointerEvent) => {
+        if (!event.composedPath().includes(this)) close();
+      };
+      document.addEventListener('pointerdown', outside, { capture: true });
       input.addEventListener('input', update);
       this.addEventListener('keydown', keydown);
       this.addEventListener('focusout', focusout);
       this.cleanup = () => {
         close();
+        document.removeEventListener('pointerdown', outside, { capture: true });
         input.removeEventListener('input', update);
         this.removeEventListener('keydown', keydown);
         this.removeEventListener('focusout', focusout);

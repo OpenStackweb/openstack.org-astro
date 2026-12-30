@@ -1,4 +1,45 @@
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
+import { stripTypeScriptTypes } from 'node:module';
+
+test('Safari touch blur preserves the suggestion until click; outside taps and keyboard exit dismiss it', () => {
+  const source = readFileSync(
+    new URL('../../src/components/SearchSuggestions.astro', import.meta.url),
+    'utf8',
+  );
+  const script = source.split('<script>')[1].split('</script>')[0];
+  const document = new EventTarget();
+  const input = new EventTarget();
+  const panel = { hidden: false, querySelector: () => ({ replaceChildren() {} }) };
+  let Component;
+  runInNewContext(stripTypeScriptTypes(script), {
+    HTMLElement: EventTarget,
+    document,
+    clearTimeout,
+    customElements: {
+      get() {},
+      define(_, element) {
+        Component = element;
+      },
+    },
+  });
+  const widget = new Component();
+  widget.querySelector = (selector) => ({ input, '.suggestions': panel })[selector] ?? {};
+  widget.contains = (target) => target === input;
+  widget.connectedCallback();
+  widget.dispatchEvent(Object.assign(new Event('focusout'), { relatedTarget: null }));
+  assert.equal(panel.hidden, false);
+  document.dispatchEvent(new Event('pointerdown'));
+  assert.equal(panel.hidden, true);
+  panel.hidden = false;
+  widget.dispatchEvent(Object.assign(new Event('focusout'), { relatedTarget: document }));
+  assert.equal(panel.hidden, true);
+  widget.disconnectedCallback();
+  panel.hidden = false;
+  document.dispatchEvent(new Event('pointerdown'));
+  assert.equal(panel.hidden, false);
+});
 import assert from 'node:assert/strict';
 import { publicSuggestions, suggestSite, searchSite } from '../../src/lib/server/site-search.mjs';
 
